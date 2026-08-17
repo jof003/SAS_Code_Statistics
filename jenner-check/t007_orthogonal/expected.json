@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T16:27:54.573066+00:00",
+  "_captured_run_id": "r_629f69afa7414762ba4d0adcdf9e3349",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WoodTrts",
+    "NOTE: PROC GLM data=WoodTrts"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

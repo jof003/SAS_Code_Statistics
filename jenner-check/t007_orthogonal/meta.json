@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_orthogonal",
+  "source_file": "Orthogonal.sas",
+  "source_blob_sha": "abfd82438eedcae279ff4ba8a0c50658f66d19b2",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "PROC GLM with orthogonal and non-orthogonal CONTRAST statements on wood-treatment data; runs unmodified."
+}

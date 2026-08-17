@@ -1,0 +1,112 @@
+                                                The UNIVARIATE Procedure
+                                                    Variable:  water
+
+                                                        Moments
+
+N                                 31    Sum Weights                       31
+Mean                       13.977419    Sum Observations          433.300000
+Std Deviation               2.406756    Variance                    5.792473
+Skewness                    0.048719    Kurtosis                   -0.772517
+Uncorrected SS           6230.190000    Corrected SS              173.774194
+Coeff Variation            17.218885    Std Error Mean              0.432266
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      13.977419  Std Deviation  2.406756
+Median    13.700000  Variance       5.792473
+Mode      13.700000  Range          9.000000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       9.400000
+1%           9.400000
+5%          10.000000
+10%         11.100000
+25% Q1      12.000000
+50% Median  13.700000
+75% Q3      15.800000
+90%         17.000000
+95%         18.200000
+99%         18.400000
+100% Max    18.400000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 9.400000         8  16.600000        31
+10.000000        25  17.000000        23
+10.600000         1  17.400000         9
+11.100000        14  18.200000        29
+11.400000        30  18.400000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.33522    Pr > |t|    <.0001
+                                    Sign           M      15.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       248    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                  9 |4                      1   
+                 10 |05                     2   
+                 11 |0458                   4   
+                 12 |0559                   4  |
+                 13 |05566                  5  +
+                 14 |0036                   4  +
+                 15 |1488                   4  |
+                 16 |566                    3   
+                 17 |03                     2   
+                 18 |13                     2   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=water
+           |     +-----+
+           |     |     |
+        9.4-----*-----18.4   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+      18.4+                                         *+++ *
+          |                                       *++
+          |                                     *++
+          |                                 ***+
+          |                              ***+
+          |                            **+
+          |                         +**
+          |                      +***
+          |                   +***
+          |                 +**
+          |              +***
+          |           *+*
+          |        +*+
+       9.4+    *+++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                 The BOXPLOT Procedure
+
+Schematic Plots for ReactionTime
+
+Group                 N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+Placebo              10         0.37         0.61         0.84         0.95         1.97         0.93         0.51
+Alcohol              10         0.98         1.27         1.44         1.76         3.07         1.64         0.66
+------------------------------------------------------------------------------------------------------------

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T16:27:54.569335+00:00",
+  "_captured_run_id": "r_2ac2342babe341c9a052f900eb0b30ad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC TTEST",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

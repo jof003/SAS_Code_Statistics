@@ -1,0 +1,34 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA warehouse
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote warehouse (15 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TTEST data=warehouse
+
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: DATA drugs
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote drugs (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=drugs
+
+NOTE: Read 20 rows from drugs.
+NOTE: Wrote drugs (20 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC UNIVARIATE
+NOTE: PROC TTEST data=drugs
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

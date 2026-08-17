@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA a
+
+
+NOTE: Wrote a (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=a
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
+NOTE: DATA a
+
+
+NOTE: Wrote a (21 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

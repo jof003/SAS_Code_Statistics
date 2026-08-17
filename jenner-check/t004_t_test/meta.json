@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_t_test",
+  "source_file": "T_Test.sas",
+  "source_blob_sha": "9e7d6e2d94ec7f6356971493d72808f1e55ca518",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "One-sample PROC TTEST (h0=25) plus two-sample PROC TTEST/PROC UNIVARIATE with qqplot on drug potency data; runs unmodified."
+}

@@ -1,0 +1,215 @@
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+trt              4  A B C D 
+
+Number of Observations Read        16
+Number of Observations Used        16
+
+                            The GLM Procedure                             
+                        Dependent Variable: value                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      2421.80128    807.26709     11.52    0.0008
+Error                  12       840.67352     70.05613                    
+Corrected Total        15      3262.47481                                 
+
+R-Square  Coeff Var  Root MSE  value Mean
+--------  ---------  --------  ----------
+0.742320    9.20799  8.369954   90.898813
+
+Source          DF   Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ----------  -----------  --------  --------
+trt              3  2421.80128    807.26709     11.52    0.0008
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+trt              3   2421.80128    807.26709     11.52    0.0008
+
+         Means for Effect: trt         
+
+Level          Mean   Std Dev         N
+--------  ---------  --------  --------
+A          79.54225   8.57211         4
+B          77.88400   8.69203         4
+C         100.83600   4.99675         4
+D         105.33300  10.30653         4
+
+Brown and Forsythe's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   1.1333    0.3748
+
+        t Tests (LSD) for value        
+
+                                       
+----------------------------  ---------
+Alpha                              0.10
+Error Degrees of Freedom             12
+Error Mean Square             70.056127
+Critical Value of t             1.78229
+Least Significant Difference    10.5484
+
+Means with the same letter are not significantly different.
+
+t Grouping      Mean         N  trt     
+----------  --------  --------  --------
+A           105.3330         4  D       
+A           100.8360         4  C       
+B            79.5422         4  A       
+B            77.8840         4  B       
+
+
+  Obs  trt  rep    value  residual
+-----  ---  ---  -------  --------
+    1  A      1   73.471  -6.07125
+    2  A      2   73.523  -6.01925
+    3  A      3   91.681  12.13875
+    4  A      4   79.494  -0.04825
+    5  B      1   67.786   -10.098
+    6  B      2   78.678     0.794
+    7  B      3   88.891    11.007
+    8  B      4   76.181    -1.703
+    9  C      1  104.143     3.307
+   10  C      2  103.115     2.279
+   11  C      3   93.397    -7.439
+   12  C      4  102.689     1.853
+   13  D      1   115.28     9.947
+   14  D      2   96.586    -8.747
+   15  D      3   96.292    -9.041
+   16  D      4  113.174     7.841
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  residual
+
+                                                        Moments
+
+N                                 16    Sum Weights                       16
+Mean                       -0.000000    Sum Observations           -0.000000
+Std Deviation               7.486314    Variance                   56.044902
+Skewness                    0.244585    Kurtosis                   -1.209453
+Uncorrected SS            840.673525    Corrected SS              840.673525
+Coeff Variation                    .    Std Error Mean              1.871579
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      -0.000000  Std Deviation   7.486314
+Median     0.372875  Variance       56.044902
+Mode              .  Range          22.236750
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      -10.098000
+1%          -10.098000
+5%          -10.098000
+10%          -9.041000
+25% Q1       -6.755125
+50% Median    0.372875
+75% Q3        5.574000
+90%          11.007000
+95%          12.138750
+99%          12.138750
+100% Max     12.138750
+
+          Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs      Value       Obs
+----------  --------  ---------  --------
+-10.098000         5   3.307000         9
+ -9.041000        15   7.841000        16
+ -8.747000        14   9.947000        13
+ -7.439000        11  11.007000         7
+ -6.071250         1  12.138750         3
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.928065007  0.227133335
+Kolmogorov-Smirnov  0.164311283  0.721472573
+Anderson-Darling    0.384058792      0.15
+Cramer-von Mises    0.05134265  0.874837407
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t         0    Pr > |t|    1.0000
+                                    Sign           M         0    Pr >= |M|   1.0000
+                                    Signed Rank    S         3    Pr >= |S|   0.8999
+
+
+                    Stem Leaf                     #  Boxplot
+                -11 |9                      1   
+                -10 |9                      1   
+                 -9 |2                      1   
+                 -8 |5                      1   
+                 -7 |99                     2  |
+                 -6 |                       0  |
+                 -5 |                       0  |
+                 -4 |                       0  |
+                 -3 |                       0  |
+                 -2 |2                      1  |
+                 -1 |9                      1  +
+                  0 |7                      1  +
+                  1 |8                      1  |
+                  2 |2                      1  |
+                  3 |3                      1  |
+                  4 |                       0  |
+                  5 |                       0  |
+                  6 |                       0   
+                  7 |8                      1   
+                  8 |                       0   
+                  9 |9                      1   
+                 10 |                       0   
+                 11 |0                      1   
+                 12 |1                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=residual
+           |     +-----+
+           |     |     |
+        -10.098-----*-----12.138749999999993   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+   12.1387+                                         ++*
+          |                                   *  *++
+          |                                    ++
+          |                                 *++
+          |                               +++
+          |                             ++*
+          |                           *+*
+          |                        *+*
+          |                      +*+
+          |                    ++
+          |                  ++
+          |               ++* * *
+          |            *++*
+   -10.098+       *   ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+

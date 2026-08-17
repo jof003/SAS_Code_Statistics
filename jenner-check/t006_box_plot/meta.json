@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_box_plot",
+  "source_file": "Box_Plot.sas",
+  "source_blob_sha": "5db39b6abb85652d4fac2099edc40a81f6e299da",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "PROC UNIVARIATE (rat water intake) and PROC BOXPLOT (reaction-time schematic box plot) on inline data; runs unmodified."
+}

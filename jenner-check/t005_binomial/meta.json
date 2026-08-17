@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_binomial",
+  "source_file": "Binomial.sas",
+  "source_blob_sha": "660c0c31957d2ad6859f266551e2196bc2307d2b",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "PROBBNML/PDF binomial distribution functions; runs unmodified."
+}

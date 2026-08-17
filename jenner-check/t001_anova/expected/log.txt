@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA crd
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote crd (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=crd
+
+NOTE: OUTPUT dataset written to: /tmp/work/r_b8e313cf1aa941edb184d4fa9fbf280a/work/fcd2e7ea-2d18-411e-81df-3c828819c5fa/junk.avro
+NOTE: MEANS sidecar written to: /tmp/work/r_b8e313cf1aa941edb184d4fa9fbf280a/work/fcd2e7ea-2d18-411e-81df-3c828819c5fa/junk_means.json
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC PRINT data=junk
+
+NOTE: PROC PRINT completed: 16 observations printed, 4 variables
+NOTE: SYMBOL1 statement processed (INTERPOL=NONE, VALUE=CIRCLE).
+NOTE: PROC UNIVARIATE
