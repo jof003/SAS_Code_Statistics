@@ -1,0 +1,240 @@
+                   The TTEST Procedure                    
+                     Variable:  time                      
+
+       N      Mean   Std Dev   Std Err   Minimum   Maximum
+--------  --------  --------  --------  --------  --------
+      15   28.2000   11.4405    2.9539   10.0000   55.0000
+
+Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------  --------  -------------  ----------------  --------  ----------------
+      22.9972   28.2000          Infty            8.3759   11.4405           18.0428
+
+      H0: Mean = 25.0       
+
+      DF   t Value  Pr > |t|
+--------  --------  --------
+      14      1.08    0.1485
+
+                        Type=Fresh
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  potency
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       10.370000    Sum Observations          103.700000
+Std Deviation               0.323351    Variance                    0.104556
+Skewness                   -0.427412    Kurtosis                   -0.787011
+Uncorrected SS           1076.310000    Corrected SS                0.941000
+Coeff Variation             3.118134    Std Error Mean              0.102252
+
+         Basic Statistical Measures         
+
+Location             Variability            
+--------  ---------  -------------  --------
+Mean      10.370000  Std Deviation  0.323351
+Median    10.400000  Variance       0.104556
+Mode      10.200000  Range          1.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       9.800000
+1%           9.800000
+5%           9.800000
+10%          9.900000
+25% Q1      10.200000
+50% Median  10.400000
+75% Q3      10.600000
+90%         10.750000
+95%         10.800000
+99%         10.800000
+100% Max    10.800000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+ 9.800000         5  10.500000         2
+10.000000         9  10.600000         6
+10.200000         1  10.600000        10
+10.200000         8  10.700000         7
+10.300000         3  10.800000         4
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.952771261  0.701338315
+Kolmogorov-Smirnov  0.16155157  0.920706953
+Anderson-Darling    0.249883139      0.15
+Cramer-von Mises    0.040903362  0.937440689
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  101.4157    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                        Type=Stored
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  potency
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        9.830000    Sum Observations           98.300000
+Std Deviation               0.240601    Variance                    0.057889
+Skewness                    0.277616    Kurtosis                   -1.269273
+Uncorrected SS            966.810000    Corrected SS                0.521000
+Coeff Variation             2.447621    Std Error Mean              0.076085
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      9.830000  Std Deviation  0.240601
+Median    9.800000  Variance       0.057889
+Mode      9.600000  Range          0.700000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       9.500000
+1%           9.500000
+5%           9.500000
+10%          9.550000
+25% Q1       9.600000
+50% Median   9.800000
+75% Q3      10.100000
+90%         10.150000
+95%         10.200000
+99%         10.200000
+100% Max    10.200000
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+9.500000         7   9.800000         9
+9.600000         2   9.900000        10
+9.600000         8  10.100000         3
+9.700000         6  10.100000         5
+9.800000         1  10.200000         4
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.93464471  0.495096932
+Kolmogorov-Smirnov  0.169109038  0.893418584
+Anderson-Darling    0.306821325      0.15
+Cramer-von Mises    0.045385061  0.91360784
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   129.198    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                    Stem Leaf                     #  Boxplot
+                  9 |55568889               8   
+                 10 |000111355568          12   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                         Normal Probability Plot
+      10.8+                                          ++*
+          |                                       *++
+          |                                  * *+++
+          |                                * +++
+          |                                ++
+          |                             ++*
+          |                           ***
+          |                        *+*
+          |                      +*
+          |                   +++*
+          |                 +** *
+          |              ++*
+          |           *++*
+       9.5+      *  ++
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+
+
+                                                    Schematic Plots
+
+      10.8 +      |
+           |      |
+           |   +-----+
+           |   *-----*
+     10.33 +   |  +  |
+           |   +-----+        |
+           |      |        +-----+
+           |      |        |     |
+      9.85 +      |        *--+--*
+           |               |     |
+           |               +-----+
+       9.5 +                  |
+           ------+-----------+-----
+      Type    Fresh       Stored
+
+                         The TTEST Procedure                          
+                          Variable:  potency                          
+
+Type               N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+Fresh             10   10.3700    0.3234    0.1023    9.8000   10.8000
+Stored            10    9.8300    0.2406    0.0761    9.5000   10.2000
+Diff (1-2)              0.5400                                        
+
+Type        Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+Fresh             10.1387   10.3700        10.6013            0.2224    0.3234            0.5903
+Stored             9.6579    9.8300        10.0021            0.1655    0.2406            0.4392
+Diff (1-2)         0.2722    0.5400         0.8078            0.2153    0.2850            0.4215
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18      4.24    0.0005
+Satterthwaite  Unequal        16.6      4.24    0.0006
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.81    0.3917
+

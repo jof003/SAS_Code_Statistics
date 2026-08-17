@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA rats
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 31 rows from DATALINES.
+NOTE: Wrote rats (31 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS Graphics is OFF.
+NOTE: PROC UNIVARIATE
+NOTE: DATA DUI
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote DUI (20 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC BOXPLOT data=DUI
+
+NOTE: ODS plot written: boxplot.spec.json

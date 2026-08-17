@@ -1,0 +1,51 @@
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+Brand            4  A B C D 
+
+Number of Observations Read        12
+Number of Observations Used        12
+
+                            The GLM Procedure                             
+                          Dependent Variable: y                           
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3        27.00000      9.00000      9.00    0.0061
+Error                   8         8.00000      1.00000                    
+Corrected Total        11        35.00000                                 
+
+R-Square  Coeff Var  Root MSE    y Mean
+--------  ---------  --------  --------
+0.771429   18.18182  1.000000  5.500000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+Brand            3   27.00000      9.00000      9.00    0.0061
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Brand            3     27.00000      9.00000      9.00    0.0061
+
+                    Contrast Results                    
+
+Contrast             DF  Contrast SS   F Value    Pr > F
+-------------  --------  -----------  --------  --------
+l1 orthog             1       5.4000      5.40    0.0486
+l2 orthog             1      12.0000     12.00    0.0085
+l3 orthog             1       9.6000      9.60    0.0147
+l1 non-orthog         1       1.5000      1.50    0.2555
+l2 non-orthog         1      13.5000     13.50    0.0063
+l3 non-orthog         1      13.5000     13.50    0.0063
+
+       Means for Effect: Brand        
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+A          4.00000   1.00000         3
+B          5.00000   1.00000         3
+C          8.00000   1.00000         3
+D          5.00000   1.00000         3
+

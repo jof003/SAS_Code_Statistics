@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_correlation",
+  "source_file": "Correlation.sas",
+  "source_blob_sha": "58df34f7530e39bf6db23f38532cf0b028a4ccce",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "PROC REG + PROC CORR on inline data, plus a seeded rannor()/NORMAL() correlation simulation; verified reproducible across two POSTs (fixed seeds 34422 / 1234567)."
+}

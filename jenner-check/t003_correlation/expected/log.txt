@@ -1,0 +1,105 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA road
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote road (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=road
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: reg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: reg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: reg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: reg_qq_plot.spec.json
+NOTE: ODS plot written: reg_cooksd.spec.json
+NOTE: ODS plot written: reg_fitplot.spec.json
+NOTE: PROC REG ODS Graphics generated.
+NOTE: PROC CORR data=road
+
+NOTE: DATA scatter
+
+
+NOTE: Wrote scatter (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: SYMBOL1 statement processed (INTERPOL=NONE, VALUE=DOT).
+NOTE: PROC GPLOT data=scatter
+
+NOTE: ODS plot written: gplot_basic.spec.json
+NOTE: ODS plot written: gplot_2.spec.json
+NOTE: PROC CORR data=scatter
+
+NOTE: DATA corr
+
+Finished 1x10 samples
+Finished 2x10 samples
+Finished 3x10 samples
+Finished 4x10 samples
+Finished 5x10 samples
+Finished 6x10 samples
+Finished 7x10 samples
+Finished 8x10 samples
+Finished 9x10 samples
+Finished 10x10 samples
+Finished 11x10 samples
+Finished 12x10 samples
+Finished 13x10 samples
+Finished 14x10 samples
+Finished 15x10 samples
+Finished 16x10 samples
+Finished 17x10 samples
+Finished 18x10 samples
+Finished 19x10 samples
+Finished 20x10 samples
+Finished 21x10 samples
+Finished 22x10 samples
+Finished 23x10 samples
+Finished 24x10 samples
+Finished 25x10 samples
+Finished 26x10 samples
+Finished 27x10 samples
+Finished 28x10 samples
+Finished 29x10 samples
+Finished 30x10 samples
+Finished 31x10 samples
+Finished 32x10 samples
+Finished 33x10 samples
+Finished 34x10 samples
+Finished 35x10 samples
+Finished 36x10 samples
+Finished 37x10 samples
+Finished 38x10 samples
+Finished 39x10 samples
+Finished 40x10 samples
+Finished 41x10 samples
+Finished 42x10 samples
+Finished 43x10 samples
+Finished 44x10 samples
+Finished 45x10 samples
+Finished 46x10 samples
+Finished 47x10 samples
+Finished 48x10 samples
+Finished 49x10 samples
+Finished 50x10 samples
+
+NOTE: Wrote corr (100 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CORR data=corr
+
+NOTE: Output dataset written to: /tmp/work/r_5a5b495667d34bbcb05a7ce7bfe3cc5f/work/a56ad649-6851-4e48-b934-fa66226ec63c/out1.avro
+NOTE: DATA NEXT
+
+
+NOTE: Read 40 rows from OUT1.
+NOTE: Wrote NEXT (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE

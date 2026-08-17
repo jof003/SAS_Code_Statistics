@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_chi_square",
+  "source_file": "Chi_Square.sas",
+  "source_blob_sha": "ff149c870cb18778a83526eb6bd00dc4d6417a82",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "PROBCHI/CINV chi-square distribution functions plus PROC PRINT; runs unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_anova",
+  "source_file": "ANOVA.sas",
+  "source_blob_sha": "6001df15f472550d6539abbc4d75cd157f18d26c",
+  "source_commit": "07bce8ff43789a94a14a8896eb0a5d77b488186b",
+  "notes": "Complete randomized design ANOVA (PROC GLM + PROC UNIVARIATE with probplot) on inline treatment data; runs unmodified, only options obs=100 added."
+}
